@@ -15,7 +15,10 @@
 		"incremental": true,
 		"paths": {
 			"@/*": ["./*"]
-		}
+		},
+
+        // manual changes
+        "noUnusedParameters": false
 	},
 	"include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts", "**/*.mts"],
 	"exclude": ["node_modules"]
