@@ -1,7 +1,9 @@
 import { NextPage } from "next";
 import Head from "next/head";
 import Link from "next/link";
-import styles from "@/styles/hello.module.css"
+import Image from "next/image";
+
+import styles from "@/styles/hello.module.css";
 
 const Hello: NextPage = () => {
 	return (
@@ -11,13 +13,16 @@ const Hello: NextPage = () => {
 				<meta property="og:title" content="Hello World" key="title" />
 			</Head>
 			<p>Hello World!</p>
-			<div>
+			<div className="anchor-vs-Link">
 				<a className={styles.anchor} href="https://ign.com" target="_blank">
 					external link
 				</a>
 				<p>And the link for an </p>
-				<Link className={styles.Link} href="/components/weather">internal page</Link>
+				<Link className={styles.Link} href="/components/weather">
+					internal page
+				</Link>
 			</div>
+			<Image src="/vercel.svg" alt="Vercel Logo" width={72} height={16} />
 		</div>
 	);
 };
