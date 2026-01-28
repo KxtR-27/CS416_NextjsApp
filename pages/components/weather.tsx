@@ -1,4 +1,5 @@
 import { NextPage } from "next";
+import Head from "next/head";
 import { useEffect, useState } from "react";
 
 const PageComponentWeather: NextPage = () => {
@@ -20,7 +21,15 @@ const PageComponentWeather: NextPage = () => {
 		);
 	};
 
-	return <WeatherComponent weather="sunny" />;
+	return (
+		<>
+            <Head>
+				<title>Weather Page</title>
+				<meta property="og:title" content="Weather" key="title" />
+			</Head>
+			<WeatherComponent weather="sunny" />
+		</>
+	);
 };
 
 export default PageComponentWeather;
