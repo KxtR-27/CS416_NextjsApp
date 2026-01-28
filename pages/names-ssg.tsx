@@ -13,7 +13,7 @@ const NamesSSG: NextPage = ({ names }: InferGetServerSidePropsType<typeof getSta
 	return <ul>{output}</ul>;
 };
 
-const getStaticProps: GetStaticProps = async context => {
+const getStaticProps: GetStaticProps = async _context => {
 	const names = await fetchNames();
 
 	return {
